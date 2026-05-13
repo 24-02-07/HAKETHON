@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Report Disaster | DisasterAI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <h1 class="logo">
+            Disaster<span>AI</span>
+        </h1>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="alerts.html">Alerts</a></li>
+            <li><a href="dashboard.html">Dashboard</a></li>
+            <li><a href="report.html">Report</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <!-- ================= HEADER ================= -->
+
+    <section class="page-header">
+
+        <h2>REPORT DISASTER</h2>
+
+        <p>
+            Submit emergency incidents for quick rescue response and monitoring.
+        </p>
+
+    </section>
+
+    <!-- ================= REPORT FORM ================= -->
+
+    <section class="report-section">
+
+        <form class="report-form">
+
+            <div class="input-box">
+
+                <label>Full Name</label>
+
+                <input type="text" placeholder="Enter your name" required>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Disaster Type</label>
+
+                <select required>
+
+                    <option value="">Select Disaster</option>
+
+                    <option>Flood</option>
+
+                    <option>Earthquake</option>
+
+                    <option>Forest Fire</option>
+
+                    <option>Cyclone</option>
+
+                    <option>Landslide</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Location</label>
+
+                <input type="text" placeholder="Enter affected location" required>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Emergency Level</label>
+
+                <select required>
+
+                    <option value="">Select Level</option>
+
+                    <option>Low</option>
+
+                    <option>Medium</option>
+
+                    <option>High</option>
+
+                    <option>Critical</option>
+
+                </select>
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Upload Image</label>
+
+                <input type="file">
+
+            </div>
+
+            <div class="input-box">
+
+                <label>Description</label>
+
+                <textarea placeholder="Describe the disaster situation"></textarea>
+
+            </div>
+
+            <button type="submit" class="btn submit-btn">
+
+                🚨 Submit Emergency Alert
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- ================= LIVE HELP ================= -->
+
+    <section class="help-section">
+
+        <h2>Emergency Assistance</h2>
+
+        <div class="help-container">
+
+            <div class="help-card">
+
+                <i class="fa-solid fa-truck-medical"></i>
+
+                <h3>Rescue Teams</h3>
+
+                <p>Rapid response rescue units available 24/7.</p>
+
+            </div>
+
+            <div class="help-card">
+
+                <i class="fa-solid fa-hospital"></i>
+
+                <h3>Medical Support</h3>
+
+                <p>Emergency medical assistance and hospitals nearby.</p>
+
+            </div>
+
+            <div class="help-card">
+
+                <i class="fa-solid fa-phone-volume"></i>
+
+                <h3>Emergency Hotline</h3>
+
+                <p>Contact authorities immediately for urgent support.</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <p>
+            © 2026 DisasterAI | Smart Disaster Management System
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
